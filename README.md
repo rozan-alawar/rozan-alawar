@@ -5,7 +5,7 @@
 
 - 📘 I’m currently learning **Flutter 💙**
 
-- 🌱 I've 2+ years of self learning and trining in mobile developer by **flutter**
+- 🌱 I've 3+ years of self learning and trining in mobile developer by **flutter**
 
 - 👯 I’m looking to collaborate on **Open Source Projects**
 
