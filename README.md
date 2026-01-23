@@ -47,11 +47,10 @@ class RozanAlawar {
 
 ### 📧 Email
 [![Email 1](https://img.shields.io/badge/rosanalawer2002@gmail.com-0175C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosanalawer2002@gmail.com)
-[![Email 2](https://img.shields.io/badge/rosanelawer@gmail.com-54C5F8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosanelawer@gmail.com)
 
 ### Social Links
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-42A5F5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rozan-alawar/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0175C2?style=for-the-badge&logo=flutter&logoColor=white)](https://rozanalawar.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0175C2?style=for-the-badge&logo=flutter&logoColor=white)](https://rozan-alawar-protofolio.replit.app/)
 [![CV](https://img.shields.io/badge/My%20CV-54C5F8?style=for-the-badge&logo=readme&logoColor=white)](https://docs.google.com/document/d/1nL01GZjDENnJ3NZ_F9kTuugmDKY7eNmB9epMeWxpJL0/edit?tab=t.0)
 
 </div>
