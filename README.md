@@ -1,28 +1,56 @@
-<a href="https://rozan-pi.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./showcase/intro-still.svg"><img src="./showcase/intro.svg" alt="Rozan Abu Alawar — Flutter developer for iOS and Android. Visit my portfolio" width="100%"></picture></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0175C2&height=200&section=header&text=Flutter%20Developer&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Building%20beautiful%20mobile%20apps&descAlignY=55&descAlign=50" alt="Flutter Developer — Building beautiful mobile apps" width="100%" />
+</div>
 
-I’ve spent **4+ years building and testing Flutter apps** for iOS and Android. My work ranges from a 604-page Quran reader that works offline to voice navigation for women looking for support services in Gaza.
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=0175C2&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Rozan+Abu+Alawar;Flutter+%26+Dart+Developer;4%2B+Years+of+Experience;I+love+coding+%26+reading%21" alt="Hi, I'm Rozan Abu Alawar. Flutter and Dart developer with 4+ years of experience." />
+</div>
 
-[Portfolio](https://rozan-pi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rozan-alawar/) · [Explore the code](#code-and-data)
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="450" alt="Coding animation" />
+</div>
 
-## Mobile apps
+## About Me
 
-<p align="center">
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/mushaf-qatar.md"><img src="./showcase/mushaf-qatar.svg" alt="Mushaf Qatar — Offline reading. Open project and downloads" width="49%"></a>
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/noor-go.md"><img src="./showcase/noor-go.svg" alt="NOOR GO — Ride booking. Open project and downloads" width="49%"></a>
-</p>
+```dart
+class RozanAlawar {
+  final String name = "Rozan Abu Alawar";
+  final String role = "Mobile App Developer";
+  final String experience = "4+ years building apps for iOS and Android";
+  final List<String> skills = ["Flutter", "Dart", "Mobile UI/UX"];
+  final String passion = "Reading & Programming";
+  final bool openToCollaborate = true;
+}
+```
 
-<p align="center">
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/medsupport-gaza.md"><img src="./showcase/medsupport-gaza.svg" alt="MedSupport Gaza — Telemedicine. Open project and downloads" width="49%"></a>
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/amal.md"><img src="./showcase/amal.svg" alt="Amal — Voice navigation. Open project and downloads" width="49%"></a>
-</p>
+## Tech Stack
 
-<p align="center">
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/athkary.md"><img src="./showcase/athkary.svg" alt="Hisn Almuslim · Athkary — Daily Adhkar. Open project and downloads" width="49%"></a>
-  <a href="https://github.com/rozan-alawar/rozan-alawar/blob/main/showcase/alsahaba-radio.md"><img src="./showcase/alsahaba-radio.svg" alt="Alsahaba Radio — Live radio. Open project and downloads" width="49%"></a>
-</p>
+<div align="center">
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-54C5F8?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-42A5F5?style=for-the-badge&logo=ios&logoColor=white)
+
+![VS Code](https://img.shields.io/badge/VS%20Code-0175C2?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-54C5F8?style=for-the-badge&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-42A5F5?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 <details>
-<summary><strong>Store links for all 7 apps · Google Play and App Store</strong></summary>
+<summary><strong>Tools I use to build, test and release apps</strong></summary>
+
+- **Mobile** · Flutter, Dart, Riverpod, BLoC, Cubit, Provider and GetX
+- **Data and APIs** · REST APIs, Firebase Authentication, Cloud Firestore and MySQL
+- **Testing and delivery** · Functional testing, Postman, Git, Codemagic and TestFlight
+
+</details>
+
+## Projects
+
+<details open>
+<summary><strong>Mobile apps · Screenshots and store links</strong></summary>
 
 | Project | Android | iOS |
 | --- | --- | --- |
@@ -36,7 +64,8 @@ I’ve spent **4+ years building and testing Flutter apps** for iOS and Android.
 
 </details>
 
-## Code and data
+<details>
+<summary><strong>Code and data projects</strong></summary>
 
 **[Finance Assistant](https://github.com/rozan-alawar/Finance-Assistent)** · Flutter and Cubit  
 I built tools for tracking spending, monthly budgets and shared bills. [Explore the budget feature](https://github.com/rozan-alawar/Finance-Assistent/tree/main/lib/src/features/budget)
@@ -56,14 +85,30 @@ I analyzed 600 reviews from three apps and used one- and two-star ratings as a p
 **[Food Demand Analysis](https://github.com/rozan-alawar/food-demand-analysis)** · Forecasting  
 I used 145 weeks of orders from 77 fulfillment centers to estimate how much food to buy. [Forecast notebook](https://github.com/rozan-alawar/food-demand-analysis/blob/main/notebooks/07_forecast_purchase.ipynb) · [Report in Arabic](https://github.com/rozan-alawar/food-demand-analysis/blob/main/reports/report.md)
 
-<details>
-<summary><strong>Tools I use to build, test and release apps</strong></summary>
-
-- **Mobile** · Flutter, Dart, Riverpod, BLoC, Cubit, Provider and GetX
-- **Data and APIs** · REST APIs, Firebase Authentication, Cloud Firestore and MySQL
-- **Testing and delivery** · Functional testing, Postman, Git, Codemagic and TestFlight
-
 </details>
+
+## Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-42A5F5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rozan-alawar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0175C2?style=for-the-badge&logo=flutter&logoColor=white)](https://rozan-pi.vercel.app/)
+
+</div>
+
+## Flutter Passion
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" alt="Flutter animation" />
+
+  <strong>Building beautiful apps with Flutter, one widget at a time</strong>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0175C2&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
+</div>
 
 [qatar-android]: https://play.google.com/store/apps/details?id=com.islamweb.ns.quran
 [qatar-ios]: https://apps.apple.com/us/app/mushaf-qatar-%D9%85%D8%B5%D8%AD%D9%81-%D9%82%D8%B7%D8%B1/id500544210
